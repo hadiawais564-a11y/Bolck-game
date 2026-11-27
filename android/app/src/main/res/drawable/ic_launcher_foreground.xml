@@ -1,0 +1,22 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Top-Left Coral Block -->
+    <path
+        android:fillColor="#F43F5E"
+        android:pathData="M28,28 L49,28 Q52,28 52,31 L52,49 Q52,52 49,52 L31,52 Q28,52 28,49 Z" />
+    <!-- Top-Right Amber Block -->
+    <path
+        android:fillColor="#F59E0B"
+        android:pathData="M56,28 L77,28 Q80,28 80,31 L80,49 Q80,52 77,52 L59,52 Q56,52 56,49 Z" />
+    <!-- Bottom-Left Cyan Block -->
+    <path
+        android:fillColor="#06B6D4"
+        android:pathData="M28,56 L49,56 Q52,56 52,59 L52,77 Q52,80 49,80 L31,80 Q28,80 28,77 Z" />
+    <!-- Bottom-Right Emerald Block -->
+    <path
+        android:fillColor="#10B981"
+        android:pathData="M56,56 L77,56 Q80,56 80,59 L80,77 Q80,80 77,80 L59,80 Q56,80 56,77 Z" />
+</vector>

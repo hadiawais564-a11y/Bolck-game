@@ -1,0 +1,6 @@
+{
+  "name": "BLOCK BLAST MASTER",
+  "description": "BLOCK BLAST MASTER — Classic 8x8 block puzzle game with drag-and-drop block placement, multi-line clears, up to 8x combo multipliers, synthesized audio, and offline play.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
