@@ -33,7 +33,11 @@ export const AndroidBuildsSection: React.FC = () => {
 
   useEffect(() => {
     fetch('/downloads/build-manifest.json')
-      .then((res) => (res.ok ? res.json() : null))
+      .then((res) => {
+        const ct = res.headers.get('content-type') || '';
+        if (!res.ok || !ct.includes('application/json')) return null;
+        return res.json();
+      })
       .then((data: BuildManifest | null) => {
         if (data && Array.isArray(data.artifacts) && data.artifacts.length > 0) {
           setManifest(data);
